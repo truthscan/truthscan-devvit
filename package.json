@@ -4,6 +4,7 @@
   "license": "BSD-3-Clause",
   "type": "module",
   "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
     "login": "devvit login",
     "dev": "devvit playtest",
     "upload": "devvit upload",
